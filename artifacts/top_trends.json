@@ -1,0 +1,16 @@
+{
+  "items": [
+    "dress",
+    "shirt",
+    "watch",
+    "bag",
+    "shoes"
+  ],
+  "colors": [
+    "black",
+    "blue",
+    "white",
+    "green",
+    "pink"
+  ]
+}

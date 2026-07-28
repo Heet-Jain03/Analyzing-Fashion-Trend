@@ -1,0 +1,851 @@
+[
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.48588336718351294,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_135102",
+    "timestamp": "2025-10-24T13:51:02.223416"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_135115",
+    "timestamp": "2025-10-24T13:51:15.439923"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_135254",
+    "timestamp": "2025-10-24T13:52:54.206669"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.48588336718351294,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_135328",
+    "timestamp": "2025-10-24T13:53:28.664291"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4858833671835129,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_135733",
+    "timestamp": "2025-10-24T13:57:33.352783"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_135844",
+    "timestamp": "2025-10-24T13:58:44.691487"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.4439389566169449,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140045",
+    "timestamp": "2025-10-24T14:00:45.735482"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140336",
+    "timestamp": "2025-10-24T14:03:36.026325"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140357",
+    "timestamp": "2025-10-24T14:03:57.916262"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140425",
+    "timestamp": "2025-10-24T14:04:25.086516"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140446",
+    "timestamp": "2025-10-24T14:04:46.388449"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.4439389566169449,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140503",
+    "timestamp": "2025-10-24T14:05:03.015423"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140525",
+    "timestamp": "2025-10-24T14:05:25.126243"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.485883367183513,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140552",
+    "timestamp": "2025-10-24T14:05:52.283726"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140640",
+    "timestamp": "2025-10-24T14:06:40.823332"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.485883367183513,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140926",
+    "timestamp": "2025-10-24T14:09:26.571995"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140942",
+    "timestamp": "2025-10-24T14:09:42.474713"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_140959",
+    "timestamp": "2025-10-24T14:09:59.556936"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141141",
+    "timestamp": "2025-10-24T14:11:41.268583"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141258",
+    "timestamp": "2025-10-24T14:12:58.947818"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141340",
+    "timestamp": "2025-10-24T14:13:40.405530"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141402",
+    "timestamp": "2025-10-24T14:14:02.578207"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141426",
+    "timestamp": "2025-10-24T14:14:26.101025"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141634",
+    "timestamp": "2025-10-24T14:16:34.415010"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.49534215995316955,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_141708",
+    "timestamp": "2025-10-24T14:17:08.986484"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_142101",
+    "timestamp": "2025-10-24T14:21:01.609516"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_142130",
+    "timestamp": "2025-10-24T14:21:30.763249"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_142907",
+    "timestamp": "2025-10-24T14:29:07.397544"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_143022",
+    "timestamp": "2025-10-24T14:30:22.417280"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4858833671835129,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_143311",
+    "timestamp": "2025-10-24T14:33:11.509954"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_143328",
+    "timestamp": "2025-10-24T14:33:28.028961"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.485883367183513,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_144214",
+    "timestamp": "2025-10-24T14:42:14.585690"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.485883367183513,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251024_144412",
+    "timestamp": "2025-10-24T14:44:12.804797"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251028_010708",
+    "timestamp": "2025-10-28T01:07:08.784874"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251028_010957",
+    "timestamp": "2025-10-28T01:09:57.447332"
+  },
+  {
+    "filename": "images.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.485883367183513,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251028_011240",
+    "timestamp": "2025-10-28T01:12:40.611735"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251028_012037",
+    "timestamp": "2025-10-28T01:20:37.613429"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251028_012103",
+    "timestamp": "2025-10-28T01:21:03.217173"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251028_012335",
+    "timestamp": "2025-10-28T01:23:35.969188"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251101_032507",
+    "timestamp": "2025-11-01T03:25:07.595786"
+  },
+  {
+    "filename": "test t w.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.485883367183513,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251101_192240",
+    "timestamp": "2025-11-01T19:22:40.623496"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251101_194234",
+    "timestamp": "2025-11-01T19:42:34.219906"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251101_195037",
+    "timestamp": "2025-11-01T19:50:37.063675"
+  },
+  {
+    "filename": "test t w.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.48588336718351294,
+    "colors": [
+      "beige",
+      "black",
+      "red"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251101_201127",
+    "timestamp": "2025-11-01T20:11:27.066203"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251101_201153",
+    "timestamp": "2025-11-01T20:11:53.885218"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251102_073748",
+    "timestamp": "2025-11-02T07:37:48.138167"
+  },
+  {
+    "filename": "test 2 o.jpg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.44393895661694494,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251108_133602",
+    "timestamp": "2025-11-08T13:36:02.574288"
+  },
+  {
+    "filename": "test t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.4953421599531695,
+    "colors": [
+      "white",
+      "black",
+      "beige"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251108_133712",
+    "timestamp": "2025-11-08T13:37:12.442059"
+  },
+  {
+    "filename": "test o.jpeg",
+    "trend_status": "Outdated",
+    "ensemble_pred": 0,
+    "ensemble_prob": 0.46763757632174496,
+    "colors": [
+      "red",
+      "black",
+      "white"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251108_135122",
+    "timestamp": "2025-11-08T13:51:22.206609"
+  },
+  {
+    "filename": "test 2 t.jpeg",
+    "trend_status": "Trending",
+    "ensemble_pred": 1,
+    "ensemble_prob": 0.5073396029381058,
+    "colors": [
+      "beige",
+      "black"
+    ],
+    "items": [
+      "top",
+      "bottom"
+    ],
+    "id": "analysis_20251108_135232",
+    "timestamp": "2025-11-08T13:52:32.097330"
+  }
+]

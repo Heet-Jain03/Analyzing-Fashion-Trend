@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Large datasets
+data/kaggle_raw/
+
+# Trained models
+artifacts/*.pkl
+
+# Uploaded images
+uploads/
+
+# Kaggle credentials
+datasets/kaggle.json
